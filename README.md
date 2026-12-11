@@ -138,3 +138,11 @@ Seluruh kontrak tipe data di [`src/data/types.ts`](./src/data/types.ts) telah di
 - Pengelolaan **Roster Guru, Program Keahlian & Mitra DUDI (`313+`)**
 - Pengumpulan & ekspor data formulir **BKK & Tracer Study Alumni (BMW)** serta **Sekretariat Kontak**
 - Sinkronisasi jadwal **Kalender Pendidikan**, prestasi siswa, dan unit **Ekstrakurikuler**
+
+---
+
+## Lisensi
+
+Source code proyek ini dilisensikan di bawah **[MIT License](./LICENSE)** (`© 2026 SALUTIONS · Akhmad Zaqi Riyadi & SMK Negeri 1 Adiwerna`).  
+Seluruh logo resmi sekolah, identitas institusi, dokumentasi foto/video, serta merek dagang mitra DUDI yang ada di direktori `public/` merupakan hak cipta milik masing-masing pemilik resmi dan digunakan khusus untuk portal informasi SMK Negeri 1 Adiwerna.
+
